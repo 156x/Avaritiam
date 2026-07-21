@@ -1,0 +1,51 @@
+# AI-cliche blacklist — Cofounder B owns and expands this (target 150+).
+# One phrase per line, lowercase. '#' comments and blank lines ignored.
+# Used by diagnostics.py to flag cliches present in the AI source.
+delve
+delve into
+in conclusion
+it is important to note
+it's important to note
+it is worth noting
+a testament to
+plays a vital role
+plays a crucial role
+plays a pivotal role
+in today's world
+in today's fast-paced world
+navigating the landscape
+navigating the complexities
+at the end of the day
+when it comes to
+let's dive in
+dive deep
+a beacon of
+a rich tapestry
+tapestry of
+underscores the importance
+it is essential to
+seamlessly
+robust framework
+game-changer
+game changer
+cutting-edge
+ever-evolving
+ever-changing
+fast-paced
+paradigm shift
+harness the power
+unlock the potential
+unleash
+elevate your
+take it to the next level
+foster
+myriad
+plethora
+realm of
+in the realm of
+embark on a journey
+first and foremost
+last but not least
+needless to say
+it goes without saying
+the fact of the matter

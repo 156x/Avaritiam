@@ -1,0 +1,25 @@
+# Hedging phrases — flagged in the AI source by diagnostics.py.
+# One phrase per line, lowercase.
+generally
+in general
+typically
+in most cases
+in many cases
+to some extent
+arguably
+it could be argued
+it can be argued
+some might say
+it seems that
+it appears that
+perhaps
+possibly
+relatively
+somewhat
+in a sense
+more or less
+by and large
+for the most part
+tends to
+often
+usually

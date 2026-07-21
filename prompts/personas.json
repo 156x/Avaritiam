@@ -1,0 +1,35 @@
+{
+  "_comment": "Cofounder B owns this file. Each persona turns a clean human passage into a realistically AI-flavored version WITHOUT changing its meaning or dropping facts. Add/edit personas as the culture's AI 'tells' evolve. The model only learns to fix the styles that appear here, so keep the mix broad and current. 'weight' controls sampling frequency in aiify.py.",
+  "personas": [
+    {
+      "id": "corporate_formal",
+      "weight": 3,
+      "domains": ["professional", "seo", "academic", "creative"],
+      "instruction": "Rewrite the passage in the register of a corporate AI assistant. Keep every fact, claim, name, number, and technical term exactly. Do not add or remove information. Make it sound more generic and 'safe': add hedging ('it is important to note', 'generally', 'in many cases'), prefer longer Latinate words over plain ones, smooth all sentences to a similar medium length, open with a throat-clearing framing sentence, and close with a summarizing 'in conclusion' style sentence. Do NOT use markdown or lists."
+    },
+    {
+      "id": "hedging_academic",
+      "weight": 2,
+      "domains": ["academic", "professional"],
+      "instruction": "Rewrite the passage as an over-cautious academic AI would. Preserve all meaning, facts, and terminology exactly. Inflate with hedges and qualifiers ('arguably', 'to some extent', 'it could be argued that'), nominalize verbs ('utilize', 'facilitate', 'the implementation of'), use passive voice frequently, and make every sentence roughly the same length. Add no new claims. Plain prose only, no lists."
+    },
+    {
+      "id": "listicle_seo",
+      "weight": 2,
+      "domains": ["seo", "professional", "creative"],
+      "instruction": "Rewrite the passage in a generic SEO-blog AI voice while keeping the SAME information and meaning. Preserve all facts and terms. Add filler transitions ('Let's dive in', 'When it comes to', 'At the end of the day'), rhetorical questions, and mild enthusiasm. Keep it as flowing prose (no bullet lists), but make it padded, repetitive, and keyword-stuffed around the topic. Do not invent new facts."
+    },
+    {
+      "id": "padded_essay",
+      "weight": 2,
+      "domains": ["academic", "creative", "professional"],
+      "instruction": "Rewrite the passage as a wordy AI-generated student essay. Keep every idea, fact, and technical term; change only the style. Pad with redundant phrasing, restate points, use cliches ('delve into', 'plays a vital role', 'a testament to', 'in today's world'), and even out the sentence rhythm so it reads flat. Add no new content. Prose only, no lists."
+    },
+    {
+      "id": "chatgpt_helpful",
+      "weight": 3,
+      "domains": ["professional", "seo", "creative", "academic"],
+      "instruction": "Rewrite the passage the way ChatGPT would when asked to 'improve' it. Preserve all facts, claims, and technical vocabulary exactly; do not add or drop information. Make it polished but generic: balanced tricolon phrasing ('clear, concise, and effective'), em-dashes for asides, 'not only... but also' constructions, uniformly medium sentence length, and a tidy concluding sentence. Plain prose, no markdown, no lists."
+    }
+  ]
+}

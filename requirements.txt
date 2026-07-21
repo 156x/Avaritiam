@@ -1,0 +1,16 @@
+# Pipeline (CPU, local) — the data-prep stages
+google-generativeai>=0.7       # aiify.py, judge.py, eval_harness.py (gemini)
+spacy>=3.7                     # diagnostics.py keyword extraction
+# python -m spacy download en_core_web_sm   # run after install
+langdetect>=1.0.9             # filter.py language check (optional)
+language_tool_python>=2.8     # filter.py grammar density (optional; needs Java)
+requests>=2.31                # eval_harness.py openai_compat backend
+
+# Training (Kaggle/GPU) — install in the notebook, NOT here:
+#   pip install "unsloth[kaggle-new]" "trl<0.9" "transformers>=4.43" datasets
+
+# Grammar backend note: default is LanguageTool (free, needs Java). Grammarly
+# has NO public grammar API — GRAMMAR_BACKEND=grammarly only works with an
+# Enterprise/Education OAuth token (see config.py). Meaning judging (judge.py)
+# is LLM-based by design: quality scorers cannot compare two texts for
+# semantic equivalence.
